@@ -67,3 +67,15 @@
 |gpsLatitude|REAL|위도||
 |gpsLongitude|REAL|경도||
 |gpsTime|DateTime|gps 위치 시간||
+
+--- 추후 추가
+
+* User
+
+|변수명|데이터 타입|설명||
+|------------|-----------|------------|--------|
+|userId|varchar(40)|유저 번호(PK)|NOT NULL|
+|userName|varchar(40)|유저 이름||
+|userMessage|Text|상태메세지||
+|userBirth|DateTime|생년월일||
+|userPicturePath|Text|프사 주소||
